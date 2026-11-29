@@ -2,6 +2,7 @@
   "name": "maple-atelier",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "pnpm@10.34.9",
   "scripts": {
     "dev": "next dev --webpack",
     "dev:turbo": "next dev",
@@ -25,12 +26,12 @@
     "@mui/icons-material": "^9.0.1",
     "@mui/material": "^9.0.1",
     "@mui/material-nextjs": "^9.0.1",
-    "@opennextjs/cloudflare": "^1.19.8",
+    "@opennextjs/cloudflare": "^1.20.19",
     "@tanstack/react-virtual": "^3.13.24",
     "drizzle-orm": "^0.45.2",
     "embla-carousel-autoplay": "^8.6.0",
     "embla-carousel-react": "^8.6.0",
-    "next": "16.3.3",
+    "next": "16.4.6",
     "next-auth": "5.0.0-beta.32",
     "react": "19.2.4",
     "react-dom": "19.2.4",
@@ -38,36 +39,43 @@
     "zustand": "^5.0.13"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20260508.1",
+    "@cloudflare/workers-types": "^5.20261129.1",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "drizzle-kit": "^0.31.10",
     "eslint": "^9",
-    "eslint-config-next": "16.3.3",
+    "eslint-config-next": "16.4.6",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "wrangler": "^4.90.0"
+    "wrangler": "^4.169.1"
   },
   "pnpm": {
     "overrides": {
       "postcss": "^8.5.23",
       "esbuild": "^0.28.1",
-      "qs": "^6.15.2",
+      "qs": "^6.16.1",
       "ws": "^8.20.1",
-      "undici": "^7.29.0",
+      "undici": "^7.30.1",
       "nanoid": "^3.3.18",
       "form-data": "^4.0.6",
-      "body-parser": "^2.3.0",
-      "js-yaml": "^4.3.1",
+      "body-parser": "^2.4.0",
+      "js-yaml": "^4.3.2",
       "@babel/core": "^7.29.6",
-      "sharp": "^0.35.0",
-      "brace-expansion@1": "^1.1.16",
+      "sharp": "^0.35.5",
+      "brace-expansion@1": "^1.1.21",
       "brace-expansion@2": "^2.1.4",
-      "brace-expansion@5": "^5.0.9"
+      "brace-expansion@5": "^5.0.12",
+      "browserslist": "^4.28.7",
+      "baseline-browser-mapping": "^2.11.0",
+      "source-map-js": "^1.2.2",
+      "proxy-addr": "^2.0.8",
+      "zod@4": "^4.6.6",
+      "fast-xml-parser": "^5.12.0"
     },
     "ignoredBuiltDependencies": [
+      "esbuild",
       "sharp",
       "unrs-resolver"
     ]
