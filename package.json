@@ -77,7 +77,19 @@
     "ignoredBuiltDependencies": [
       "esbuild",
       "sharp",
-      "unrs-resolver"
-    ]
+      "unrs-resolver",
+      "workerd"
+    ],
+    "allowedDeprecatedVersions": {
+      "@esbuild-kit/core-utils": "3.3.2",
+      "@esbuild-kit/esm-loader": "2.6.5",
+      "@smithy/smithy-client": "4.12.13",
+      "node-domexception": "1.0.0"
+    },
+    "auditConfig": {
+      "ignoreGhsas": [
+        "GHSA-g3hv-75wg-m249"
+      ]
+    }
   }
 }
