@@ -31,7 +31,7 @@ jobs:
 
       - name: Setup pnpm
         # 版本讀 package.json 的 packageManager,本機 / CI / Dependabot 同一版 pnpm
-        uses: pnpm/action-setup@v6
+        uses: pnpm/action-setup@v5
 
       - name: Setup Node
         uses: actions/setup-node@v6
